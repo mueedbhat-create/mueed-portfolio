@@ -10,6 +10,7 @@ export const post: BlogPost = {
   intro:
     "Every channel has diminishing returns: the more you spend, the more you pay for each extra customer, because the platform has already reached the people most likely to buy. So the useful number when scaling is marginal CPA, the cost of the next customers, not the average across all of them. A campaign can show a healthy average CPA while the last ₹25,000 you added bought customers at a loss. Scale in steps, watch marginal CPA against your break-even from part 2, and stop when they meet. Bidding strategies set how the platform trades volume for efficiency: Maximize conversions spends the budget for the most results, target CPA and target ROAS hold a cost or return goal and limit volume to do it. Scale vertically by raising budgets, horizontally by adding new audiences, creatives, channels and offers.",
   date: "2026-11-09",
+  updated: "2026-12-05",
   keywords: [
     "scaling Facebook ads",
     "marginal CPA",

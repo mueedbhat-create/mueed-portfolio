@@ -10,6 +10,7 @@ export const post: BlogPost = {
   intro:
     "A landing page is where you stop paying for attention and start earning a result, and improving it is often the cheapest way to lower CPA. If your conversion rate goes from 2% to 3%, every rupee of ad spend produces 50% more conversions without touching the ads. The biggest factor is message match: the page should repeat the promise of the ad the visitor just clicked, in the first screen, with the same words and offer. After that, look at speed on mobile, the length and friction of forms, proof close to the call to action, and one clear next step. Test changes one at a time, and judge them on downstream quality as well as raw conversion rate, because an easier form can bring more leads and worse customers.",
   date: "2026-10-30",
+  updated: "2026-12-05",
   keywords: [
     "landing page conversion rate",
     "message match",

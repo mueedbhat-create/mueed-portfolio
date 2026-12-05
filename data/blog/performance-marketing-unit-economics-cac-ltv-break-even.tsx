@@ -10,6 +10,7 @@ export const post: BlogPost = {
   intro:
     "Before you spend on ads you need one number: the most you can pay to win a customer and still make money. Start with contribution margin, which is the price minus product cost, shipping, payment fees and returns. On a single order, that margin is your break-even CPA, and 1 divided by your margin percentage is your break-even ROAS. If customers buy again, lifetime value (LTV) lets you pay more than one order's margin, but only if you have the cash to wait. CAC payback tells you how long that wait is. Set your target CPA below break-even, judge campaigns against it, and revisit it whenever prices, costs or repeat rates change.",
   date: "2026-09-18",
+  updated: "2026-12-05",
   keywords: [
     "unit economics performance marketing",
     "break-even CPA",

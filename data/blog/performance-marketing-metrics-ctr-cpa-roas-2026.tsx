@@ -10,6 +10,7 @@ export const post: BlogPost = {
   intro:
     "Performance marketing runs on five connected numbers. CTR (click-through rate) is clicks divided by impressions and tells you whether the ad earns attention. CPC (cost per click) is spend divided by clicks. Conversion rate is conversions divided by clicks and tells you whether the landing page and offer do their job. CPA (cost per acquisition) is spend divided by conversions, which works out to CPC divided by conversion rate. ROAS (return on ad spend) is revenue divided by spend. They form a chain, so a problem at one step shows up in every number after it. A weak ad lowers CTR, which usually raises CPC, which raises CPA and lowers ROAS, even when the landing page is fine. When a campaign underperforms, walk the chain from the top and fix the first broken link rather than the last number on the report. ROAS also needs context: a ROAS of 3 can lose money if your margin is thin, so work out your break-even ROAS before you judge a campaign.",
   date: "2026-09-09",
+  updated: "2026-12-05",
   keywords: [
     "performance marketing metrics",
     "CTR CPC CPA ROAS",
@@ -118,7 +119,12 @@ export const post: BlogPost = {
         margin, break-even ROAS is 2.5, so a ROAS of 3 is profitable. With a
         25% margin, break-even is 4, and the same ROAS of 3 loses money on
         every sale. Work this out once per product line and put it at the top
-        of the report so nobody celebrates the wrong number.
+        of the report so nobody celebrates the wrong number. I go deeper on
+        margins, CAC and LTV in{" "}
+        <Link href="/blog/performance-marketing-unit-economics-cac-ltv-break-even">
+          unit economics and break-even CPA
+        </Link>
+        .
       </p>
       <table>
         <thead>
@@ -162,6 +168,42 @@ export const post: BlogPost = {
           five tasks I&apos;d automate first
         </Link>
         . The judgment about what to change still sits with you.
+      </p>
+      <p>
+        If you want the full picture, I wrote a 10-part series that starts
+        with{" "}
+        <Link href="/blog/what-is-performance-marketing-beginners-guide">
+          what performance marketing is
+        </Link>{" "}
+        and goes through{" "}
+        <Link href="/blog/conversion-tracking-setup-pixel-capi-utm-ga4">
+          tracking
+        </Link>
+        ,{" "}
+        <Link href="/blog/google-search-ads-auction-quality-score-explained">
+          Google Search ads
+        </Link>
+        ,{" "}
+        <Link href="/blog/meta-ads-account-structure-learning-phase">
+          Meta ads
+        </Link>
+        ,{" "}
+        <Link href="/blog/ad-creative-testing-framework-hooks-angles-fatigue">
+          creative testing
+        </Link>
+        ,{" "}
+        <Link href="/blog/landing-page-cro-paid-traffic-message-match">
+          landing pages
+        </Link>
+        ,{" "}
+        <Link href="/blog/scaling-ad-spend-bidding-diminishing-returns">
+          scaling spend
+        </Link>{" "}
+        and{" "}
+        <Link href="/blog/incrementality-testing-mmm-mer-measurement">
+          measuring incrementality
+        </Link>
+        .
       </p>
       <p>
         I run campaigns against these numbers at{" "}

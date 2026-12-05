@@ -10,6 +10,7 @@ export const post: BlogPost = {
   intro:
     "Ad platforms can only optimize toward conversions they can see. A browser pixel (the Meta Pixel or a Google tag) fires when someone completes an action on your site, but ad blockers, browser privacy rules and consent choices stop a share of those events from arriving. Server-side tracking, such as Meta's Conversions API or Google's enhanced conversions, sends the same event from your server, which recovers some of that loss. Use both, with a shared event ID so the platform can remove duplicates. Tag every ad link with UTM parameters so GA4 can attribute visits, and accept that each tool will report a different number. They count with different rules, so pick one source of truth for decisions and use the platform reports to steer inside each platform.",
   date: "2026-09-27",
+  updated: "2026-12-05",
   keywords: [
     "conversion tracking setup",
     "Meta Conversions API",

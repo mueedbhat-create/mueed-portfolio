@@ -10,6 +10,7 @@ export const post: BlogPost = {
   intro:
     "On Meta and other algorithm-driven platforms, creative now does most of the targeting, so it's the biggest lever you control. Test in layers. First test angles, the reason someone should care: price, a problem solved, social proof, a comparison. Then test executions of the winning angle: different hooks, formats and visuals. Judge video by hook rate (how many viewers get past the first three seconds) and hold rate (how many keep watching), then by CTR and CPA. Change one big thing per test and give each ad enough spend to produce meaningful conversions. Every ad eventually fatigues as the audience has seen it too often. Watch for rising frequency, falling CTR and rising CPA together, and have the next round of creative ready before that happens.",
   date: "2026-10-26",
+  updated: "2026-12-05",
   keywords: [
     "ad creative testing framework",
     "creative fatigue",

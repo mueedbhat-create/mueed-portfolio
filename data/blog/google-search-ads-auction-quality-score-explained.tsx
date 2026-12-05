@@ -10,6 +10,7 @@ export const post: BlogPost = {
   intro:
     "Every Google search with ads triggers an auction. Google doesn't simply pick the highest bid. It calculates Ad Rank from your bid, the quality of your ad and landing page, the expected effect of ad assets, and the context of the search. Better quality can win a higher position at a lower cost, and you usually pay only what's needed to hold your position, not your full bid. Quality Score, shown from 1 to 10 per keyword, is a diagnostic built from expected CTR, ad relevance and landing page experience. Use it to find weak spots rather than as a target. Match types control which searches can trigger your ads: broad casts widest, phrase and exact narrow it, and negative keywords block searches you don't want. The search terms report shows what you actually paid for.",
   date: "2026-10-14",
+  updated: "2026-12-05",
   keywords: [
     "how Google Ads auction works",
     "Ad Rank",

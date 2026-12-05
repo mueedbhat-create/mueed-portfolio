@@ -10,6 +10,7 @@ export const post: BlogPost = {
   intro:
     "Every ad channel either captures demand that already exists or creates demand that doesn't exist yet. Search and shopping ads capture it: someone types what they want and you show up. Social, video and display create it: you interrupt someone who wasn't looking and give them a reason to want something. Capture converts better but runs out, because only so many people search each month. Creation scales further but takes longer and looks worse in last-click reports. Start where your buyers already look, usually search for known needs and Meta for visual or impulse products, prove the unit economics on one channel, then add a second channel that creates the demand the first one captures.",
   date: "2026-10-02",
+  updated: "2026-12-05",
   keywords: [
     "performance marketing channels",
     "demand capture vs demand creation",

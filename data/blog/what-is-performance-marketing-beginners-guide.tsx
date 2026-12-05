@@ -10,6 +10,7 @@ export const post: BlogPost = {
   intro:
     "Performance marketing is advertising where you pay for, and judge, every rupee by a measurable action: a click, a lead, a sale or an install. You set a goal, buy ads on platforms like Google, Meta or LinkedIn, track what each ad produces, and move money toward whatever brings results at a cost you can afford. Brand marketing tries to make people remember you. Performance marketing tries to make them act now, and it can prove whether they did. The whole discipline runs on one loop: launch, measure, learn, reallocate. Everything else in this series (unit economics, tracking, channels, creative, landing pages, scaling and measurement) is a way of running that loop better.",
   date: "2026-09-12",
+  updated: "2026-12-05",
   keywords: [
     "what is performance marketing",
     "performance marketing for beginners",

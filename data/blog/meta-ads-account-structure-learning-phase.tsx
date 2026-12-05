@@ -10,6 +10,7 @@ export const post: BlogPost = {
   intro:
     "Meta ads are organized in three levels: campaigns set the objective, ad sets set budget, audience and optimization event, and ads hold the creative. Delivery is decided by Meta's algorithm, which shows each ad to the people it predicts are most likely to take the action you optimize for. That makes your conversion data and your creative more important than detailed interest targeting, so most accounts now do better with broad audiences and fewer, larger ad sets. Each new or significantly edited ad set enters a learning phase while the system gathers data, and Meta says it needs roughly 50 optimization events in a week to exit. Consolidate budgets so ad sets can reach that, and avoid frequent edits that restart learning.",
   date: "2026-10-17",
+  updated: "2026-12-05",
   keywords: [
     "Meta ads learning phase",
     "Facebook ads campaign structure",

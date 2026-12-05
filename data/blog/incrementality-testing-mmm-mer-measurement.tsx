@@ -10,6 +10,7 @@ export const post: BlogPost = {
   intro:
     "Ad platforms report conversions that happened after someone saw or clicked an ad. Some of those people would have bought anyway, so attributed conversions overstate what ads caused. Incrementality is the share that ads truly added. You measure it with experiments: hold back ads from a random group of people or a set of regions, compare them with the group that saw ads, and the difference is the lift. Marketing mix modelling (MMM) estimates each channel's contribution from historical spend and sales data, and is useful once you spend across several channels for a year or more. MER (total revenue divided by total marketing spend) is a simple business-level check that no platform can inflate. Use experiments to calibrate the platforms, MER to watch the whole business, and platform reports for day-to-day steering.",
   date: "2026-11-14",
+  updated: "2026-12-05",
   keywords: [
     "incrementality testing",
     "marketing mix modelling",
